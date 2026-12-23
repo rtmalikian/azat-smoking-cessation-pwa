@@ -1,0 +1,11 @@
+type,sha,date,author,message
+commit,b30f0b1,2026-10-13,Raphael Malikian,eggs: explorer egg for visiting all sections (Anania Shirakatsi lore); SW v5
+commit,4e2bfa5,2026-10-13,Raphael Malikian,eggs: move triggers off artwork to dedicated tap spots; app self-updates on new releases (SW v4)
+commit,edf98e6,2026-10-13,Raphael Malikian,"about: dad's full story — quit smoking years before heart attack, quit drinking, lifestyle/diet; SW cache v3"
+commit,2da48c3,2026-10-13,Raphael Malikian,fix: bump SW cache to v2 and precache eggs.js so phones get updates
+commit,5e6521b,2026-10-13,Raphael Malikian,feat: about-the-maker page with Raphael's story (trilingual)
+commit,80616ac,2026-10-13,Raphael Malikian,"feat: 12 Armenian-lore easter eggs, hidden trophies, legends codex"
+commit,d30f49e,2026-10-13,Raphael Malikian,docs: roadmap section linking 7 contributor-opportunity issues
+commit,b6c0a48,2026-10-13,Raphael Malikian,"a11y: expose radio/checkbox cards to assistive tech (roles, keyboard, aria-checked)"
+commit,2cc5fb9,2026-10-13,Raphael Malikian,"feat: Azat quit-smoking PWA — trilingual (EN/RU/ՀԱՅ), SOS tools, trophies, reminders"
+commit,97ac16c,2026-10-13,Raphael Malikian,docs: trilingual README (EN/ՀԱՅ/RU)
