@@ -1,0 +1,816 @@
+[
+  {
+    "sha": "b30f0b1213c737e43a7cdbf6ac77301a20abb97d",
+    "node_id": "C_kwDOVGyTkdoAKGIzMGYwYjEyMTNjNzM3ZTQzYTdjZGJmNmFjNzczMDFhMjBhYmI5N2Q",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T10:00:25Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T10:00:25Z"
+      },
+      "message": "eggs: explorer egg for visiting all sections (Anania Shirakatsi lore); SW v5",
+      "tree": {
+        "sha": "b3696fb17a3417097b36978e854d934453b22a95",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/b3696fb17a3417097b36978e854d934453b22a95"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/b30f0b1213c737e43a7cdbf6ac77301a20abb97d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/b30f0b1213c737e43a7cdbf6ac77301a20abb97d",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/b30f0b1213c737e43a7cdbf6ac77301a20abb97d",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/b30f0b1213c737e43a7cdbf6ac77301a20abb97d/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4e2bfa547269caab03ea69938aace7dd89fb5ddf",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/4e2bfa547269caab03ea69938aace7dd89fb5ddf",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/4e2bfa547269caab03ea69938aace7dd89fb5ddf"
+      }
+    ]
+  },
+  {
+    "sha": "4e2bfa547269caab03ea69938aace7dd89fb5ddf",
+    "node_id": "C_kwDOVGyTkdoAKDRlMmJmYTU0NzI2OWNhYWIwM2VhNjk5MzhhYWNlN2RkODlmYjVkZGY",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:58:14Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:58:14Z"
+      },
+      "message": "eggs: move triggers off artwork to dedicated tap spots; app self-updates on new releases (SW v4)",
+      "tree": {
+        "sha": "3944f20618f23c0c48d515a96dc7efd859c285f5",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/3944f20618f23c0c48d515a96dc7efd859c285f5"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/4e2bfa547269caab03ea69938aace7dd89fb5ddf",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/4e2bfa547269caab03ea69938aace7dd89fb5ddf",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/4e2bfa547269caab03ea69938aace7dd89fb5ddf",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/4e2bfa547269caab03ea69938aace7dd89fb5ddf/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "edf98e6b0383d9628c3a29cc483a06f704124b38",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/edf98e6b0383d9628c3a29cc483a06f704124b38",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/edf98e6b0383d9628c3a29cc483a06f704124b38"
+      }
+    ]
+  },
+  {
+    "sha": "edf98e6b0383d9628c3a29cc483a06f704124b38",
+    "node_id": "C_kwDOVGyTkdoAKGVkZjk4ZTZiMDM4M2Q5NjI4YzNhMjljYzQ4M2EwNmY3MDQxMjRiMzg",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:55:00Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:55:00Z"
+      },
+      "message": "about: dad's full story \u2014 quit smoking years before heart attack, quit drinking, lifestyle/diet; SW cache v3",
+      "tree": {
+        "sha": "38e01e5b62a7a361e6e02b52bc42d6c859930dbf",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/38e01e5b62a7a361e6e02b52bc42d6c859930dbf"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/edf98e6b0383d9628c3a29cc483a06f704124b38",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/edf98e6b0383d9628c3a29cc483a06f704124b38",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/edf98e6b0383d9628c3a29cc483a06f704124b38",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/edf98e6b0383d9628c3a29cc483a06f704124b38/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c"
+      }
+    ]
+  },
+  {
+    "sha": "2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c",
+    "node_id": "C_kwDOVGyTkdoAKDJkYTQ4YzNkNmJmNjYyZGY1OTBiOWExYzA4OGY5ZjllYjlmNGE3M2M",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:51:02Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:51:02Z"
+      },
+      "message": "fix: bump SW cache to v2 and precache eggs.js so phones get updates",
+      "tree": {
+        "sha": "bb5e81f6da86d305a921d196241cac9740f897fa",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/bb5e81f6da86d305a921d196241cac9740f897fa"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/2da48c3d6bf662df590b9a1c088f9f9eb9f4a73c/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "5e6521b21992be9f86cbbd218bc3793115578f1d",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/5e6521b21992be9f86cbbd218bc3793115578f1d",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/5e6521b21992be9f86cbbd218bc3793115578f1d"
+      }
+    ]
+  },
+  {
+    "sha": "5e6521b21992be9f86cbbd218bc3793115578f1d",
+    "node_id": "C_kwDOVGyTkdoAKDVlNjUyMWIyMTk5MmJlOWY4NmNiYmQyMThiYzM3OTMxMTU1NzhmMWQ",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:46:29Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T09:46:29Z"
+      },
+      "message": "feat: about-the-maker page with Raphael's story (trilingual)",
+      "tree": {
+        "sha": "584e8dde16216c259ee94b0ade27791935cdf7fc",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/584e8dde16216c259ee94b0ade27791935cdf7fc"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/5e6521b21992be9f86cbbd218bc3793115578f1d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/5e6521b21992be9f86cbbd218bc3793115578f1d",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/5e6521b21992be9f86cbbd218bc3793115578f1d",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/5e6521b21992be9f86cbbd218bc3793115578f1d/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "80616acb2cf93cda11ac91e5b2f50ee88148f952",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/80616acb2cf93cda11ac91e5b2f50ee88148f952",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/80616acb2cf93cda11ac91e5b2f50ee88148f952"
+      }
+    ]
+  },
+  {
+    "sha": "80616acb2cf93cda11ac91e5b2f50ee88148f952",
+    "node_id": "C_kwDOVGyTkdoAKDgwNjE2YWNiMmNmOTNjZGExMWFjOTFlNWIyZjUwZWU4ODE0OGY5NTI",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:52:16Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:52:16Z"
+      },
+      "message": "feat: 12 Armenian-lore easter eggs, hidden trophies, legends codex",
+      "tree": {
+        "sha": "366193f7565a90e363d5fb81e0c1e64387ad2a13",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/366193f7565a90e363d5fb81e0c1e64387ad2a13"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/80616acb2cf93cda11ac91e5b2f50ee88148f952",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/80616acb2cf93cda11ac91e5b2f50ee88148f952",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/80616acb2cf93cda11ac91e5b2f50ee88148f952",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/80616acb2cf93cda11ac91e5b2f50ee88148f952/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d30f49e412c8de5b14e52ea4a1552065ed56fa12",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/d30f49e412c8de5b14e52ea4a1552065ed56fa12",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/d30f49e412c8de5b14e52ea4a1552065ed56fa12"
+      }
+    ]
+  },
+  {
+    "sha": "d30f49e412c8de5b14e52ea4a1552065ed56fa12",
+    "node_id": "C_kwDOVGyTkdoAKGQzMGY0OWU0MTJjOGRlNWIxNGU1MmVhNGExNTUyMDY1ZWQ1NmZhMTI",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:41:08Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:41:08Z"
+      },
+      "message": "docs: roadmap section linking 7 contributor-opportunity issues",
+      "tree": {
+        "sha": "4948e611f8ad9fb37a3d4b4d4a25d2d549bd4fc8",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/4948e611f8ad9fb37a3d4b4d4a25d2d549bd4fc8"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/d30f49e412c8de5b14e52ea4a1552065ed56fa12",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/d30f49e412c8de5b14e52ea4a1552065ed56fa12",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/d30f49e412c8de5b14e52ea4a1552065ed56fa12",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/d30f49e412c8de5b14e52ea4a1552065ed56fa12/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b"
+      }
+    ]
+  },
+  {
+    "sha": "b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b",
+    "node_id": "C_kwDOVGyTkdoAKGI2YzBhNDg4YzFhMzhjZTk2ZTY5NzNhYTdmNGIyNmI1YTViNWYxNmI",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:37:16Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:37:16Z"
+      },
+      "message": "a11y: expose radio/checkbox cards to assistive tech (roles, keyboard, aria-checked)",
+      "tree": {
+        "sha": "5029628e6a7b3a5f333cf7eae49044e6ebf44612",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/5029628e6a7b3a5f333cf7eae49044e6ebf44612"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/b6c0a488c1a38ce96e6973aa7f4b26b5a5b5f16b/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2cc5fb9768f99de46e45b170f109da81533a9df7",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/2cc5fb9768f99de46e45b170f109da81533a9df7",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/2cc5fb9768f99de46e45b170f109da81533a9df7"
+      }
+    ]
+  },
+  {
+    "sha": "2cc5fb9768f99de46e45b170f109da81533a9df7",
+    "node_id": "C_kwDOVGyTkdoAKDJjYzVmYjk3NjhmOTlkZTQ2ZTQ1YjE3MGYxMDlkYTgxNTMzYTlkZjc",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:30:21Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:30:21Z"
+      },
+      "message": "feat: Azat quit-smoking PWA \u2014 trilingual (EN/RU/\u0540\u0531\u0545), SOS tools, trophies, reminders\n\nEvidence-based, shame-free cessation companion for Armenia.\nNo login, all data on-device. Zero dependencies, offline-first.",
+      "tree": {
+        "sha": "6231e5f4b20933a27916ea40e607d35f40522c62",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/6231e5f4b20933a27916ea40e607d35f40522c62"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/2cc5fb9768f99de46e45b170f109da81533a9df7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/2cc5fb9768f99de46e45b170f109da81533a9df7",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/2cc5fb9768f99de46e45b170f109da81533a9df7",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/2cc5fb9768f99de46e45b170f109da81533a9df7/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f",
+        "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f"
+      }
+    ]
+  },
+  {
+    "sha": "97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f",
+    "node_id": "C_kwDOVGyTkdoAKDk3YWMxNmM4MDNiNGFjYjU1ZjJkN2E1ZjJkZDRjNDA4MjgyZTBkNmY",
+    "commit": {
+      "author": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:29:43Z"
+      },
+      "committer": {
+        "name": "Raphael Malikian",
+        "email": "rtmalikian@gmail.com",
+        "date": "2026-10-13T03:29:43Z"
+      },
+      "message": "docs: trilingual README (EN/\u0540\u0531\u0545/RU)",
+      "tree": {
+        "sha": "9fca514d1e42b375edc2d119f09ded4f98e15aef",
+        "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/9fca514d1e42b375edc2d119f09ded4f98e15aef"
+      },
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/commits/97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f",
+    "html_url": "https://github.com/rtmalikian/azat-smokefree/commit/97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f",
+    "comments_url": "https://api.github.com/repos/rtmalikian/azat-smokefree/commits/97ac16c803b4acb55f2d7a5f2dd4c408282e0d6f/comments",
+    "author": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "rtmalikian",
+      "id": 230301546,
+      "node_id": "U_kgDODbofag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230301546?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/rtmalikian",
+      "html_url": "https://github.com/rtmalikian",
+      "followers_url": "https://api.github.com/users/rtmalikian/followers",
+      "following_url": "https://api.github.com/users/rtmalikian/following{/other_user}",
+      "gists_url": "https://api.github.com/users/rtmalikian/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/rtmalikian/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/rtmalikian/subscriptions",
+      "organizations_url": "https://api.github.com/users/rtmalikian/orgs",
+      "repos_url": "https://api.github.com/users/rtmalikian/repos",
+      "events_url": "https://api.github.com/users/rtmalikian/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/rtmalikian/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": []
+  }
+]

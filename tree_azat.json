@@ -1,0 +1,148 @@
+{
+  "sha": "b30f0b1213c737e43a7cdbf6ac77301a20abb97d",
+  "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/b30f0b1213c737e43a7cdbf6ac77301a20abb97d",
+  "tree": [
+    {
+      "path": "README.hy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8e9841d912a23325fae7ee6298e6f6d9b7ea36e",
+      "size": 6135,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/a8e9841d912a23325fae7ee6298e6f6d9b7ea36e"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3576f1c7144c024f05c743c3f3819cc310f27e7e",
+      "size": 6740,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/3576f1c7144c024f05c743c3f3819cc310f27e7e"
+    },
+    {
+      "path": "README.ru.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8192601187378041d0a8584b35955734010074c",
+      "size": 5945,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/a8192601187378041d0a8584b35955734010074c"
+    },
+    {
+      "path": "css",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1b9349e855951ba4f66cbaf5ffa84975659e13cd",
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/1b9349e855951ba4f66cbaf5ffa84975659e13cd"
+    },
+    {
+      "path": "css/style.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e926f0064af2dcc25b53a901dd75d8f278f4ebf",
+      "size": 10584,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/3e926f0064af2dcc25b53a901dd75d8f278f4ebf"
+    },
+    {
+      "path": "icons",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d22cc85a442c34a4f27d0f05830aba2ca1ab53d3",
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/d22cc85a442c34a4f27d0f05830aba2ca1ab53d3"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cccc416ceb065ff37c00971f16e0eee6aa677157",
+      "size": 3173,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/cccc416ceb065ff37c00971f16e0eee6aa677157"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6979ec7c8a05b9d3aaa8f5f923d2d226013863d7",
+      "size": 9257,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/6979ec7c8a05b9d3aaa8f5f923d2d226013863d7"
+    },
+    {
+      "path": "icons/icon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4a2cdc2991f485e153746e33331ed316da0dd4d",
+      "size": 742,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/a4a2cdc2991f485e153746e33331ed316da0dd4d"
+    },
+    {
+      "path": "index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce27a78187913a95317925dcafae37869186dc8b",
+      "size": 2841,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/ce27a78187913a95317925dcafae37869186dc8b"
+    },
+    {
+      "path": "js",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7fc4401207f317b25c2e3ccea793585690ce90b4",
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/trees/7fc4401207f317b25c2e3ccea793585690ce90b4"
+    },
+    {
+      "path": "js/app.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "861a8dc159e2b3a22d62a5f4c63145172b539864",
+      "size": 43341,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/861a8dc159e2b3a22d62a5f4c63145172b539864"
+    },
+    {
+      "path": "js/data.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "847ee18252ad94df9b257dfae6e360f9352b85f9",
+      "size": 43529,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/847ee18252ad94df9b257dfae6e360f9352b85f9"
+    },
+    {
+      "path": "js/eggs.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6aa26c674a461c3c3cfae6001c40952c7ee22c08",
+      "size": 22297,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/6aa26c674a461c3c3cfae6001c40952c7ee22c08"
+    },
+    {
+      "path": "js/i18n.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b08e2279dbdf6da6e82e9a1b97b93f9872f0eb9c",
+      "size": 41515,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/b08e2279dbdf6da6e82e9a1b97b93f9872f0eb9c"
+    },
+    {
+      "path": "js/notify.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "731b1cb64d0f824c84102915fde7e81382eabfec",
+      "size": 5333,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/731b1cb64d0f824c84102915fde7e81382eabfec"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b556d510af5b24ad7de7cbb23baba3685cb0b87",
+      "size": 675,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/8b556d510af5b24ad7de7cbb23baba3685cb0b87"
+    },
+    {
+      "path": "sw.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bed38c0906003d4848b26633e7819940a4fdedd0",
+      "size": 2713,
+      "url": "https://api.github.com/repos/rtmalikian/azat-smokefree/git/blobs/bed38c0906003d4848b26633e7819940a4fdedd0"
+    }
+  ],
+  "truncated": false
+}
